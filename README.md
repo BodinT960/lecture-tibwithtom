@@ -13,6 +13,10 @@ Fichiers audio du bouton « Lire à haute voix » de [tibwithtom.com](https://ti
 - `85`, `100`, `115` : vitesse de lecture, en pour cent
 - le nom de chaque fichier est une empreinte du texte exact du passage ; la liste est dans `alphabet/passages.txt`
 
+Adresse d'un fichier : `https://bodint960.github.io/lecture-tibwithtom/alphabet/homme-clair/100/06ev0xc.mp3`
+
+Quand le texte d'un passage change, il faut un nouvel enregistrement, sous un nouveau nom.
+
 ## Logiciel
 
 Voix produites avec Supertonic 3 (Supertone Inc.), modèle sous licence OpenRAIL-M.
