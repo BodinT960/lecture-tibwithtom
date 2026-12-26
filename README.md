@@ -1,2 +1,18 @@
 # lecture-tibwithtom
-Lecture à voix haute des articles de tibwithtom.com (voix de synthèse)
+
+Fichiers audio du bouton « Lire à haute voix » de [tibwithtom.com](https://tibwithtom.com).
+
+**Ces voix sont artificielles.** Le texte français des articles, écrit par Tom tibétain, est lu par une voix de synthèse. Les mots tibétains n'en font pas partie : sur le site, ce sont des enregistrements de voix tibétaines.
+
+## Rangement
+
+`article / voix / vitesse / passage.mp3`
+
+- `alphabet` : article [Maîtriser l'alphabet tibétain](https://tibwithtom.com/alphabet-guide)
+- `homme-clair`, `homme-grave` : les deux voix d'homme
+- `85`, `100`, `115` : vitesse de lecture, en pour cent
+- le nom de chaque fichier est une empreinte du texte exact du passage ; la liste est dans `alphabet/passages.txt`
+
+## Logiciel
+
+Voix produites avec Supertonic 3 (Supertone Inc.), modèle sous licence OpenRAIL-M.
