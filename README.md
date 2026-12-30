@@ -31,6 +31,8 @@ Le dossier `monde` contient les sons d'ambiance de [La maison tibétaine](https:
 
 Les trois sons venus de Pixabay relèvent de la [licence de contenu Pixabay](https://pixabay.com/en/service/license/).
 
+- `monde-ciel-dehors.hdr` : panorama de lumière (HDRI) qui éclaire l'extérieur du jeu, d'après « Rooitou Park » de [Poly Haven](https://polyhaven.com/a/rooitou_park) (licence CC0). Réduit à 512 × 256, soleil écrêté, teinte et niveau ajustés ; il sert à la lumière ambiante et aux reflets, pas de décor.
+
 Dans le jeu, chaque boucle se lit de 0,25 s à 0,25 s + sa durée (le chant : en entier).
 
 Adresse d'un fichier : `https://bodint960.github.io/lecture-tibwithtom/monde/monde-feu.mp3`
