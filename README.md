@@ -20,6 +20,21 @@ Adresse d'un fichier : `https://bodint960.github.io/lecture-tibwithtom/alphabet/
 
 Quand le texte d'un passage change, il faut un nouvel enregistrement, sous un nouveau nom.
 
+## Sons du monde virtuel
+
+Le dossier `monde` contient les sons d'ambiance de [La maison tibétaine](https://tibwithtom.com/maison-tibetaine). Ce sont des extraits préparés pour le jeu, pas les enregistrements d'origine : découpés, mis en boucle, niveau ajusté, fichiers allégés.
+
+- `monde-chant.mp3` : « Tibetan Monks Chanting at Gyuto Branch Monastery House No. 422, McLeod Ganj », de Samuel Corwin, album *Selected Field Recordings from India and Nepal, Volume II (Religious Music)*, sur [Free Music Archive](https://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-09-Tibetan_Monks_Chanting_at_Gyuto_Branch_Monastery_House_No_422_McLeod_Ganj/), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Morceau entier ; niveau baissé, fichier allégé.
+- `monde-feu.mp3` : d'après « The sound of a flame burning in a fireplace », de restfuldreamingtunes (Pixabay). Extrait de 44 s en boucle, gros claquements adoucis.
+- `monde-vent.mp3` : d'après « Ambience wind blowing through trees 01 », de traian1984 (Pixabay). Extrait de 78 s en boucle, grave atténué.
+- `monde-oiseaux.mp3` : d'après « Forest wind with birds singing », de eryliaa (Pixabay). Extrait de 54 s en boucle, souffle grave retiré.
+
+Les trois sons venus de Pixabay relèvent de la [licence de contenu Pixabay](https://pixabay.com/en/service/license/).
+
+Dans le jeu, chaque boucle se lit de 0,25 s à 0,25 s + sa durée (le chant : en entier).
+
+Adresse d'un fichier : `https://bodint960.github.io/lecture-tibwithtom/monde/monde-feu.mp3`
+
 ## Logiciel
 
 Voix produites avec Supertonic 3 (Supertone Inc.), modèle sous licence OpenRAIL-M.
